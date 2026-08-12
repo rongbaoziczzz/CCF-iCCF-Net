@@ -1,0 +1,19 @@
+{
+  "algorithm": "CCF-Net with bounded weather FiLM and calibration-reference batch offsets",
+  "weather_features": [
+    "mean_temperature_7d",
+    "diurnal_range_7d",
+    "rain_fraction_7d",
+    "sunny_fraction_7d"
+  ],
+  "weather_film_bounds": {
+    "gamma": "1 +/- 0.15",
+    "beta": "+/- 0.15 normalized target units"
+  },
+  "batch_offset_source": "mean residual from complete-experiment OOF predictions on replicate 1-2 reference measurements",
+  "batch_offset_shrinkage": 0.5,
+  "drying_code_used": false,
+  "cold_hot_handling": "independent records; pooled Rp; no averaging",
+  "test_label_selection": false,
+  "scope": "calibration-assisted prediction for known batches; not zero-shot new-batch generalization"
+}

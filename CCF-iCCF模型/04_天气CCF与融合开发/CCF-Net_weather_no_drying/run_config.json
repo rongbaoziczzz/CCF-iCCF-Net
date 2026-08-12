@@ -1,0 +1,27 @@
+{
+  "algorithm": "CCF-Net with weather context and without drying-condition input",
+  "weather_window": "seven days ending on each experiment date",
+  "weather_features": [
+    "temp_high_mean",
+    "temp_low_mean",
+    "temp_range_mean",
+    "weather_day_中雨_mean",
+    "weather_day_多云_mean",
+    "weather_day_小雨_mean",
+    "weather_day_晴_mean",
+    "weather_day_暴雨_mean",
+    "weather_day_阴_mean",
+    "weather_night_中雨_mean",
+    "weather_night_多云_mean",
+    "weather_night_大雨_mean",
+    "weather_night_小雨_mean",
+    "weather_night_晴_mean",
+    "weather_night_阴_mean"
+  ],
+  "drying_code_used_as_input": false,
+  "cold_hot_handling": "independent records; pooled Rp; no averaging",
+  "split": "replicates 1-2 train; replicate 3 test",
+  "validation": "complete-experiment held-out early stopping",
+  "test_label_selection": false,
+  "warning": "weather is constant within each experiment and can act as an experimental-batch identifier in the replicate split"
+}

@@ -1,0 +1,17 @@
+{
+  "method": "Integrated Gradients with zero standardized-input baseline",
+  "spectral_channels": "SNV, first derivative, second derivative; absolute IG summed across channels",
+  "image_channels": "standardized RGB; absolute IG summed across channels",
+  "checkpoints": [
+    "unified_exp1.pt",
+    "unified_exp2.pt",
+    "unified_exp3.pt",
+    "unified_exp4.pt"
+  ],
+  "test_records": 64,
+  "cold_hot_handling": "independent records, pooled summaries, no averaging",
+  "derived_target": "phenol_amino_ratio = tea_polyphenols / free_amino_acids; no independent attribution row",
+  "representative_selection": "closest sample-level mean IQR-normalized absolute error to the cohort median",
+  "spectral_ig_steps": 12,
+  "image_ig_steps": 24
+}

@@ -1,0 +1,7 @@
+﻿target,delta_vs_old,grouped_bootstrap_95CI_low,grouped_bootstrap_95CI_high,bootstrap_probability_delta_le_0,bootstrap_unit,iterations
+free_amino_acids,0.0,0.0,0.0,1.0,source sample with cold/hot rows kept together,3000
+caffeine,0.09832863112649187,-0.15113148679982338,0.2444092609130057,0.19866666666666666,source sample with cold/hot rows kept together,3000
+water_extract,0.03951222319718084,-0.049718106874238166,0.14466982251710753,0.196,source sample with cold/hot rows kept together,3000
+chlorophyll,0.0,0.0,0.0,1.0,source sample with cold/hot rows kept together,3000
+tea_polyphenols,0.0,0.0,0.0,1.0,source sample with cold/hot rows kept together,3000
+phenol_amino_ratio,0.0,0.0,0.0,1.0,source sample with cold/hot rows kept together,3000

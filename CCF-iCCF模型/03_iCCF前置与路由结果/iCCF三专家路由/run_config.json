@@ -1,0 +1,242 @@
+{
+  "method": "three-expert target router",
+  "experts": [
+    "original CCF-Net",
+    "weather-FiLM calibrated CCF-Net",
+    "iCCF-Net"
+  ],
+  "honest_router_selection": "nested complete-experiment OOF, no replicate-3 labels",
+  "posthoc_router_selection_uses_replicate3": true,
+  "posthoc_confirmatory_use": false,
+  "cold_hot_handling": "independent records for Rp; kept together in grouped bootstrap; no averaging",
+  "targets": {
+    "free_amino_acids": {
+      "honest_source": "original",
+      "posthoc_source": "original",
+      "honest_gate_accepted": false,
+      "full_oof_best_source": "iccf",
+      "fold_sources": {
+        "1": "weather",
+        "2": "iccf",
+        "3": "weather",
+        "4": "weather"
+      },
+      "nested_diagnostics": {
+        "score": 1.975757138112501,
+        "Rp": 0.4018400871076718,
+        "mean_fold_Rp": 0.12842408594235494,
+        "negative_folds": 2
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 1.9526789376355458,
+          "Rp": 0.05950414717831348,
+          "mean_fold_Rp": 0.6615705646812816,
+          "negative_folds": 0
+        },
+        "weather": {
+          "score": 1.8593706307871516,
+          "Rp": 0.5551616718719737,
+          "mean_fold_Rp": -0.02519740091628479,
+          "negative_folds": 2
+        },
+        "iccf": {
+          "score": 1.7909640369881932,
+          "Rp": 0.22656792401162276,
+          "mean_fold_Rp": 0.6833227008273486,
+          "negative_folds": 0
+        }
+      }
+    },
+    "caffeine": {
+      "honest_source": "weather",
+      "posthoc_source": "weather",
+      "honest_gate_accepted": true,
+      "full_oof_best_source": "weather",
+      "fold_sources": {
+        "1": "weather",
+        "2": "weather",
+        "3": "weather",
+        "4": "weather"
+      },
+      "nested_diagnostics": {
+        "score": 1.2903321445376312,
+        "Rp": 0.4415732732415525,
+        "mean_fold_Rp": 0.2269454347402364,
+        "negative_folds": 0
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 1.6003708612916128,
+          "Rp": 0.1267894170774702,
+          "mean_fold_Rp": 0.20136614631809444,
+          "negative_folds": 0
+        },
+        "weather": {
+          "score": 1.2903321445376312,
+          "Rp": 0.4415732732415525,
+          "mean_fold_Rp": 0.2269454347402364,
+          "negative_folds": 0
+        },
+        "iccf": {
+          "score": 1.984206295799039,
+          "Rp": 0.00018060961221478094,
+          "mean_fold_Rp": -0.04951510121552487,
+          "negative_folds": 3
+        }
+      }
+    },
+    "water_extract": {
+      "honest_source": "original",
+      "posthoc_source": "iccf",
+      "honest_gate_accepted": false,
+      "full_oof_best_source": "weather",
+      "fold_sources": {
+        "1": "weather",
+        "2": "weather",
+        "3": "weather",
+        "4": "weather"
+      },
+      "nested_diagnostics": {
+        "score": 1.814219485537495,
+        "Rp": 0.6355634874586096,
+        "mean_fold_Rp": -0.08127609447151457,
+        "negative_folds": 3
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 2.3478982294649176,
+          "Rp": -0.1540453024573947,
+          "mean_fold_Rp": -0.161818862747697,
+          "negative_folds": 2
+        },
+        "weather": {
+          "score": 1.814219485537495,
+          "Rp": 0.6355634874586096,
+          "mean_fold_Rp": -0.08127609447151457,
+          "negative_folds": 3
+        },
+        "iccf": {
+          "score": 2.1475374985088393,
+          "Rp": -0.2742010737285168,
+          "mean_fold_Rp": -0.05793355056948733,
+          "negative_folds": 3
+        }
+      }
+    },
+    "chlorophyll": {
+      "honest_source": "original",
+      "posthoc_source": "iccf",
+      "honest_gate_accepted": false,
+      "full_oof_best_source": "weather",
+      "fold_sources": {
+        "1": "weather",
+        "2": "weather",
+        "3": "weather",
+        "4": "weather"
+      },
+      "nested_diagnostics": {
+        "score": 1.432305359011095,
+        "Rp": 0.5546193497072119,
+        "mean_fold_Rp": 0.11669333269784078,
+        "negative_folds": 1
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 1.7601451546351554,
+          "Rp": 0.23677175030521774,
+          "mean_fold_Rp": 0.1983559936000966,
+          "negative_folds": 1
+        },
+        "weather": {
+          "score": 1.432305359011095,
+          "Rp": 0.5546193497072119,
+          "mean_fold_Rp": 0.11669333269784078,
+          "negative_folds": 1
+        },
+        "iccf": {
+          "score": 1.7171326894583285,
+          "Rp": -0.16776812713106232,
+          "mean_fold_Rp": 0.31493813278755073,
+          "negative_folds": 1
+        }
+      }
+    },
+    "tea_polyphenols": {
+      "honest_source": "original",
+      "posthoc_source": "iccf",
+      "honest_gate_accepted": false,
+      "full_oof_best_source": "iccf",
+      "fold_sources": {
+        "1": "iccf",
+        "2": "original",
+        "3": "original",
+        "4": "iccf"
+      },
+      "nested_diagnostics": {
+        "score": 1.338106965953622,
+        "Rp": -0.002776006446051077,
+        "mean_fold_Rp": 0.5359648056632873,
+        "negative_folds": 1
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 1.2135432642785413,
+          "Rp": 0.5406573311631943,
+          "mean_fold_Rp": 0.5298293397564257,
+          "negative_folds": 1
+        },
+        "weather": {
+          "score": 1.4527101208564435,
+          "Rp": 0.1719720630087489,
+          "mean_fold_Rp": -0.019443713990102467,
+          "negative_folds": 2
+        },
+        "iccf": {
+          "score": 1.130571188470167,
+          "Rp": 0.30944098825328603,
+          "mean_fold_Rp": 0.5299965216749853,
+          "negative_folds": 0
+        }
+      }
+    },
+    "phenol_amino_ratio": {
+      "honest_source": "original",
+      "posthoc_source": "original",
+      "honest_gate_accepted": false,
+      "full_oof_best_source": "iccf",
+      "fold_sources": {
+        "1": "iccf",
+        "2": "original",
+        "3": "original",
+        "4": "iccf"
+      },
+      "nested_diagnostics": {
+        "score": 1.5943437609868147,
+        "Rp": -0.21103096852820868,
+        "mean_fold_Rp": 0.7073544033414525,
+        "negative_folds": 0
+      },
+      "expert_diagnostics": {
+        "original": {
+          "score": 1.4188058762097187,
+          "Rp": 0.3643628648719216,
+          "mean_fold_Rp": 0.6860479371261686,
+          "negative_folds": 0
+        },
+        "weather": {
+          "score": 1.5783943756702412,
+          "Rp": 0.4145482535304877,
+          "mean_fold_Rp": 0.02398001257639077,
+          "negative_folds": 2
+        },
+        "iccf": {
+          "score": 1.3901525680546432,
+          "Rp": 0.2486458110073809,
+          "mean_fold_Rp": 0.7009483652915052,
+          "negative_folds": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "backend": "Python/matplotlib",
+  "formal_raster_files_checked": 34,
+  "svg_files_checked": 17,
+  "raster_requirements": {
+    "resolution_metadata": "600 dpi (+/- 1 dpi)",
+    "nonblank": true,
+    "result": "PASS"
+  },
+  "svg_requirements": {
+    "valid_viewBox": true,
+    "editable_text_elements_present": true,
+    "result": "PASS"
+  },
+  "independent_svg_panel_counts": {
+    "Figure3": 4,
+    "Figure4": 3,
+    "Figure5": 2,
+    "Figure6": 3
+  },
+  "failures": []
+}

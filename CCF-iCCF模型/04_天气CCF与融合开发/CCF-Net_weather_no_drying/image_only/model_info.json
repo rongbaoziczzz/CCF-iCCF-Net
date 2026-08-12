@@ -1,0 +1,42 @@
+{
+  "algorithm": "CCF-Net-PyTorch",
+  "mode": "image_only",
+  "branches": [
+    "image",
+    "context"
+  ],
+  "seeds": [
+    42,
+    77,
+    123
+  ],
+  "device": "cuda",
+  "torch_version": "2.5.1+cu121",
+  "parameter_count": 58515,
+  "best_epochs": {
+    "42": 23,
+    "77": 32,
+    "123": 4
+  },
+  "training_strategy": "compact SmoothL1 ablation with leave-one-experiment early stopping",
+  "target_specific_gates": true,
+  "target_point_weights": null,
+  "target_ccc_weights": null,
+  "fine_tune_learning_rate": null,
+  "validation_split": "complete experiment held out within replicates 1-2; cold/hot pair kept together",
+  "known_treatment_context": false,
+  "known_drying_attribute": true,
+  "weather_context": false,
+  "late_fusion": false,
+  "split": "replicate 1-2 train; replicate 3 test",
+  "targets": [
+    "free_amino_acids",
+    "caffeine",
+    "water_extract",
+    "chlorophyll",
+    "tea_polyphenols"
+  ],
+  "target_definition": "cold/hot measurements retained as separate sample rows; no label averaging",
+  "ratio": "sample tea_polyphenols / sample free_amino_acids",
+  "test_label_calibration": false
+}

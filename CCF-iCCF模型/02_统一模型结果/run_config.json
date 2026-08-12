@@ -1,0 +1,22 @@
+{
+  "algorithm": "Unified CCF-iCCF-Net",
+  "routing": {
+    "free_amino_acids": "CCF expert",
+    "caffeine": "weather-conditioned CCF head",
+    "water_extract": "iCCF expert",
+    "chlorophyll": "iCCF expert",
+    "tea_polyphenols": "CCF expert",
+    "phenol_amino_ratio": "derived"
+  },
+  "inputs": "image + spectrum + drying code + four compressed weather variables",
+  "initialization": "fold-matched original CCF and iCCF checkpoints",
+  "joint_fine_tuning": true,
+  "cold_hot_handling": "independent rows; same fold; pooled Rp; no averaging",
+  "test_label_selection": false,
+  "weather_features": [
+    "mean_temperature_7d",
+    "diurnal_range_7d",
+    "rain_fraction_7d",
+    "sunny_fraction_7d"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "method": "target-wise post-hoc advantage router",
+  "routing": {
+    "free_amino_acids": "old",
+    "caffeine": "new",
+    "water_extract": "new",
+    "chlorophyll": "old",
+    "tea_polyphenols": "old",
+    "phenol_amino_ratio": "old"
+  },
+  "selection_uses_replicate3_results": true,
+  "confirmatory_use": false,
+  "cold_hot_handling": "independent records for Rp; kept together as one bootstrap unit; no averaging",
+  "interpretation": "development-only upper-bound candidate; requires a new independent batch for confirmation"
+}

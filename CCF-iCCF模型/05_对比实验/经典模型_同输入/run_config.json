@@ -1,0 +1,15 @@
+{
+  "features": "image + spectrum + drying code + four compressed weather features",
+  "weather_features": [
+    "mean_temperature_7d",
+    "diurnal_range_7d",
+    "rain_fraction_7d",
+    "sunny_fraction_7d"
+  ],
+  "batch_offset_source": "mean residual from leave-one-experiment-out predictions on replicate 1-2 reference measurements",
+  "batch_offset_shrinkage": 0.5,
+  "drying_code_used": true,
+  "cold_hot_handling": "independent records; pooled Rp; no averaging",
+  "test_label_selection": false,
+  "scope": "calibration-assisted prediction for known batches, not zero-shot new-batch generalization"
+}

@@ -1,0 +1,7 @@
+﻿target,delta_vs_previous,grouped_bootstrap_95CI_low,grouped_bootstrap_95CI_high,bootstrap_probability_delta_le_0
+free_amino_acids,0.0,0.0,0.0,1.0
+caffeine,0.0,0.0,0.0,1.0
+water_extract,0.0261417462873631,0.001838375343857579,0.05833656077808541,0.018333333333333333
+chlorophyll,0.08239831600937475,-0.054838160928851666,0.20837649942619155,0.10566666666666667
+tea_polyphenols,0.0,0.0,0.0,1.0
+phenol_amino_ratio,0.0,0.0,0.0,1.0

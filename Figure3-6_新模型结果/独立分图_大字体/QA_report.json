@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "model": "spectral-reliability retrained CCF-iCCF",
+  "independent_panels": {
+    "Figure3": 4,
+    "Figure4": 3,
+    "Figure5": 2,
+    "Figure6": 3
+  },
+  "formats_per_panel": ["SVG", "PDF", "PNG", "TIFF"],
+  "png_files_checked": 12,
+  "tiff_files_checked": 12,
+  "svg_files_checked": 12,
+  "raster_600_dpi": true,
+  "raster_nonblank": true,
+  "svg_valid_viewBox": true,
+  "svg_editable_text": true,
+  "visual_clipping_or_overlap": false,
+  "failures": []
+}

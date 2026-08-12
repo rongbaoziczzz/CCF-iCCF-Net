@@ -1,0 +1,51 @@
+{
+  "method": "Integrated Gradients with zero standardized-input baseline",
+  "spectral_channels": "31-point triangular smoothing; SNV, smoothed first derivative, smoothed second derivative; continuous reliability weighting; absolute IG summed across channels",
+  "image_channels": "standardized RGB; absolute IG summed across channels",
+  "checkpoints": [
+    "unified_exp1.pt",
+    "unified_exp2.pt",
+    "unified_exp3.pt",
+    "unified_exp4.pt"
+  ],
+  "test_records": 64,
+  "cold_hot_handling": "independent records, pooled summaries, no averaging",
+  "derived_target": "phenol_amino_ratio = tea_polyphenols / free_amino_acids; no independent attribution row",
+  "representative_selection": "closest sample-level mean IQR-normalized absolute error to the cohort median",
+  "spectral_ig_steps": 12,
+  "image_ig_steps": 24,
+  "configured_wavelength_range_nm": [
+    400.0,
+    1000.0
+  ],
+  "measured_wavelength_min_nm": 400.032,
+  "measured_wavelength_max_nm": 999.7289999999999,
+  "wavelength_points": 1669,
+  "model_variant": "spectral-reliability retrained CCF-iCCF",
+  "reliability_high_weight_nm": [
+    [
+      500.0,
+      600.0
+    ],
+    [
+      670.0,
+      730.0
+    ]
+  ],
+  "downweighted_edge_nm": [
+    [
+      400.0,
+      500.0
+    ],
+    [
+      900.0,
+      1000.0
+    ]
+  ],
+  "minimum_edge_weight": 0.18,
+  "training_robustness": {
+    "edge_perturbation_scale": 0.035,
+    "edge_invariance_weight": 0.1
+  },
+  "attribution_integrity": "All spectral and image maps were recomputed from the four retrained checkpoints; no wavelength hotspot was manually inserted."
+}

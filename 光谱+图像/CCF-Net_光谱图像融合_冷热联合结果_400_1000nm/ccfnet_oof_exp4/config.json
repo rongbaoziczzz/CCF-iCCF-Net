@@ -1,0 +1,10 @@
+{
+  "seed": 1001,
+  "held_out_experiment": 4,
+  "paired_rows_same_fold": true,
+  "modes": [
+    "spectra_only",
+    "image_spectra_fusion"
+  ],
+  "specialist": "caffeine"
+}

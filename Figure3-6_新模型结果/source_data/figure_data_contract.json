@@ -1,0 +1,17 @@
+{
+  "model": "spectral-reliability retrained CCF-iCCF",
+  "checkpoints": [
+    "unified_exp1.pt",
+    "unified_exp2.pt",
+    "unified_exp3.pt",
+    "unified_exp4.pt"
+  ],
+  "prediction_records_per_target": 64,
+  "gate_summary": "mean over four checkpoints and 64 held-out records",
+  "gate_mapping": {
+    "CCF-routed targets": "image, spectra, context mapped to image, spectra, fusion/context",
+    "iCCF-routed targets": "image, spectra, fusion experts"
+  },
+  "unchanged_comparators": "Previously trained image-only, spectra-only and classical comparator predictions are retained; only the unified CCF-iCCF predictions and derived comparisons are updated.",
+  "cold_hot_handling": "independent records; pooled without averaging"
+}

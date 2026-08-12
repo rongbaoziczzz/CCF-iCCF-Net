@@ -1,0 +1,8 @@
+target,target_cn,image_only_CCF_Net,spectra_only_CCF_Net,best_single_modality,unified_before_batch_calibration,current_unified_CCF_iCCF_Net,delta_current_vs_best_single
+free_amino_acids,游离氨基酸,0.524207,0.879178,0.879178,0.884013,0.883528,0.004350
+caffeine,咖啡碱,0.222899,0.169752,0.222899,0.431821,0.500679,0.277780
+water_extract,水浸出物,0.066329,0.767341,0.767341,0.869711,0.847074,0.079733
+chlorophyll,叶绿素,0.431021,0.571782,0.571782,0.803936,0.804646,0.232864
+tea_polyphenols,茶多酚,0.569232,0.701148,0.701148,0.712205,0.719291,0.018143
+phenol_amino_ratio,酚氨比,0.626378,0.867686,0.867686,0.850887,0.875330,0.007644
+mean,六指标平均,0.406678,0.659481,0.668339,0.758762,0.771758,0.103419

@@ -1,0 +1,43 @@
+{
+  "method": "group-OOF target reliability hard selection",
+  "selection_rows": "complete experiments held out within replicates 1-2; paired drying rows kept together",
+  "continuous_weight_fitting": false,
+  "held_out_replicate_used_for_selection": false,
+  "fusion_complexity_tolerance": 0.02,
+  "selection_objective": "normalized RMSE + 0.20 * (1 - Rp)",
+  "selected_modes": {
+    "free_amino_acids": "spectra_only",
+    "caffeine": "image_spectra_fusion",
+    "water_extract": "image_spectra_fusion",
+    "chlorophyll": "spectra_only",
+    "tea_polyphenols": "image_spectra_fusion"
+  },
+  "selection_scores": {
+    "free_amino_acids": {
+      "image_only": 1.3529656548423834,
+      "spectra_only": 1.2323041043071883,
+      "image_spectra_fusion": 1.2397964236282526
+    },
+    "caffeine": {
+      "image_only": 1.3279293542547497,
+      "spectra_only": 1.1694895243128545,
+      "image_spectra_fusion": 1.0825537641480427,
+      "caffeine_specialist": 1.1844276869086918
+    },
+    "water_extract": {
+      "image_only": 1.4513739059836779,
+      "spectra_only": 1.4439826284510828,
+      "image_spectra_fusion": 1.344839284744355
+    },
+    "chlorophyll": {
+      "image_only": 1.1459032789952175,
+      "spectra_only": 1.068000450861291,
+      "image_spectra_fusion": 1.2607867644679516
+    },
+    "tea_polyphenols": {
+      "image_only": 1.1467136218742837,
+      "spectra_only": 0.9924119760659305,
+      "image_spectra_fusion": 0.8903167675664412
+    }
+  }
+}

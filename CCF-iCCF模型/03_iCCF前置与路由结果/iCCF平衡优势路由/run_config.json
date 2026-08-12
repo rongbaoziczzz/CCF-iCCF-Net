@@ -1,0 +1,15 @@
+{
+  "method": "post-hoc balanced iCCF advantage router",
+  "routing": {
+    "free_amino_acids": "original",
+    "caffeine": "weather",
+    "water_extract": "iccf_calibrated",
+    "chlorophyll": "iccf_calibrated",
+    "tea_polyphenols": "original",
+    "phenol_amino_ratio": "original"
+  },
+  "selection_uses_replicate3_results": true,
+  "confirmatory_use": false,
+  "cold_hot_handling": "independent records for Rp; paired bootstrap unit; no averaging",
+  "criterion": "use calibrated iCCF only where both Rp and R2 improve over the previous advantage router"
+}

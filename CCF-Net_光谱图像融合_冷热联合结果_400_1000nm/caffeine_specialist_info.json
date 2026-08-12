@@ -1,0 +1,12 @@
+{
+  "target": "caffeine",
+  "architecture": "CCF-Net image_spectra_fusion",
+  "selection": "eligible only if complete-experiment OOF score beats standard experts",
+  "paired_rows_same_fold": true,
+  "best_epochs": {
+    "42": 7,
+    "77": 32,
+    "123": 33
+  },
+  "test_labels_used_for_selection": false
+}

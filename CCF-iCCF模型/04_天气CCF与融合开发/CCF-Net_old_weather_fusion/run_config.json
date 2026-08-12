@@ -1,0 +1,325 @@
+{
+  "method": "nested complete-experiment OOF gated convex fusion",
+  "experts": [
+    "original CCF-Net",
+    "weather-FiLM calibration-assisted CCF-Net"
+  ],
+  "weight_grid": [
+    0.0,
+    0.05,
+    0.1,
+    0.15000000000000002,
+    0.2,
+    0.25,
+    0.30000000000000004,
+    0.35000000000000003,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6000000000000001,
+    0.65,
+    0.7000000000000001,
+    0.75,
+    0.8,
+    0.8500000000000001,
+    0.9,
+    0.9500000000000001,
+    1.0
+  ],
+  "batch_cross_calibration": "replicate 1 calibrates replicate 2 and vice versa",
+  "batch_offset_shrinkage": 0.5,
+  "test_label_selection": false,
+  "cold_hot_handling": "independent records; pooled Rp; no averaging",
+  "confirmatory_status": "exploratory because replicate 3 has been inspected in earlier development",
+  "targets": {
+    "free_amino_acids": {
+      "old_weight": 0.35000000000000003,
+      "continuous_blend_accepted": true,
+      "fallback_component": "new",
+      "fold_weights": {
+        "1": 0.35000000000000003,
+        "2": 0.45,
+        "3": 0.35000000000000003,
+        "4": 0.35000000000000003
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.6127385844951094,
+        "Rp": 0.5204587603256207,
+        "mean_fold_Rp": 0.22561684697796125,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.3451590432961398,
+          0.3175310753333516,
+          0.2288445282324916,
+          0.010932741049862048
+        ]
+      },
+      "old_diagnostics": {
+        "score": 1.9526789376355458,
+        "Rp": 0.05950414717831348,
+        "mean_fold_Rp": 0.6615705646812816,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.5861818936552508,
+          0.6776828542844184,
+          0.6085938616316402,
+          0.7738236491538171
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.8593706307871516,
+        "Rp": 0.5551616718719737,
+        "mean_fold_Rp": -0.02519740091628479,
+        "negative_folds": 2,
+        "fold_Rp": [
+          -0.13047631754405883,
+          0.06653601177525621,
+          0.1590255012734777,
+          -0.19587479916981423
+        ]
+      }
+    },
+    "caffeine": {
+      "old_weight": 0.0,
+      "continuous_blend_accepted": false,
+      "fallback_component": "new",
+      "fold_weights": {
+        "1": 0.15000000000000002,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.303338687739147,
+        "Rp": 0.4363676121193196,
+        "mean_fold_Rp": 0.23516415830641918,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.5212316023219742,
+          0.2251098295431282,
+          0.029107227725043195,
+          0.1652079736355312
+        ]
+      },
+      "old_diagnostics": {
+        "score": 1.6003708612916128,
+        "Rp": 0.1267894170774702,
+        "mean_fold_Rp": 0.20136614631809444,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.30316019771270275,
+          0.02146531563674361,
+          0.3968662647149636,
+          0.08397280720796782
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.2903321445376312,
+        "Rp": 0.4415732732415525,
+        "mean_fold_Rp": 0.2269454347402364,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.488356708057243,
+          0.2251098295431282,
+          0.029107227725043195,
+          0.1652079736355312
+        ]
+      }
+    },
+    "water_extract": {
+      "old_weight": 0.0,
+      "continuous_blend_accepted": false,
+      "fallback_component": "new",
+      "fold_weights": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.814219485537495,
+        "Rp": 0.6355634874586096,
+        "mean_fold_Rp": -0.08127609447151457,
+        "negative_folds": 3,
+        "fold_Rp": [
+          -0.3806008366751748,
+          0.2794038693875685,
+          -0.05242932112023174,
+          -0.1714780894782202
+        ]
+      },
+      "old_diagnostics": {
+        "score": 2.3478982294649176,
+        "Rp": -0.1540453024573947,
+        "mean_fold_Rp": -0.161818862747697,
+        "negative_folds": 2,
+        "fold_Rp": [
+          0.01463763984327425,
+          -0.5072274858408385,
+          -0.16654586480400646,
+          0.011860259810782809
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.814219485537495,
+        "Rp": 0.6355634874586096,
+        "mean_fold_Rp": -0.08127609447151457,
+        "negative_folds": 3,
+        "fold_Rp": [
+          -0.3806008366751748,
+          0.2794038693875685,
+          -0.05242932112023174,
+          -0.1714780894782202
+        ]
+      }
+    },
+    "chlorophyll": {
+      "old_weight": 0.0,
+      "continuous_blend_accepted": false,
+      "fallback_component": "new",
+      "fold_weights": {
+        "1": 0.30000000000000004,
+        "2": 0.2,
+        "3": 0.1,
+        "4": 0.0
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.4665884521234622,
+        "Rp": 0.5132349141438093,
+        "mean_fold_Rp": 0.13930499845718097,
+        "negative_folds": 1,
+        "fold_Rp": [
+          0.21761604005837015,
+          -0.12057381953258671,
+          0.23922161356809382,
+          0.22095615973484659
+        ]
+      },
+      "old_diagnostics": {
+        "score": 1.7601451546351554,
+        "Rp": 0.23677175030521774,
+        "mean_fold_Rp": 0.1983559936000966,
+        "negative_folds": 1,
+        "fold_Rp": [
+          0.04346252258786003,
+          -0.09192353654167468,
+          0.5443338049655383,
+          0.29755118338866277
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.432305359011095,
+        "Rp": 0.5546193497072119,
+        "mean_fold_Rp": 0.11669333269784078,
+        "negative_folds": 1,
+        "fold_Rp": [
+          0.21904446950261314,
+          -0.11800319177605667,
+          0.14477589332996008,
+          0.22095615973484659
+        ]
+      }
+    },
+    "tea_polyphenols": {
+      "old_weight": 1.0,
+      "continuous_blend_accepted": false,
+      "fallback_component": "old",
+      "fold_weights": {
+        "1": 0.75,
+        "2": 1.0,
+        "3": 0.8,
+        "4": 0.65
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.245847170989374,
+        "Rp": 0.526795336086067,
+        "mean_fold_Rp": 0.42334044764237977,
+        "negative_folds": 1,
+        "fold_Rp": [
+          0.7864920775801602,
+          -0.006062518798819758,
+          0.7357903054488824,
+          0.17714192633929643
+        ]
+      },
+      "old_diagnostics": {
+        "score": 1.2135432642785413,
+        "Rp": 0.5406573311631943,
+        "mean_fold_Rp": 0.5298293397564257,
+        "negative_folds": 1,
+        "fold_Rp": [
+          0.7843362959867652,
+          -0.006062518798819758,
+          0.7413782338526053,
+          0.5996653479851518
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.4527101208564435,
+        "Rp": 0.1719720630087489,
+        "mean_fold_Rp": -0.019443713990102467,
+        "negative_folds": 2,
+        "fold_Rp": [
+          -0.0006441012001601791,
+          0.05753789236538154,
+          0.041391201753347345,
+          -0.17605984887897858
+        ]
+      }
+    },
+    "phenol_amino_ratio": {
+      "old_weight": 1.0,
+      "continuous_blend_accepted": false,
+      "fallback_component": "old",
+      "fold_weights": {
+        "1": 0.4,
+        "2": 0.8500000000000001,
+        "3": 0.5,
+        "4": 0.5
+      },
+      "selection_uses_replicate3_labels": false,
+      "nested_diagnostics": {
+        "score": 1.433293120289309,
+        "Rp": 0.45530100512583394,
+        "mean_fold_Rp": 0.444409079031504,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.722013678670048,
+          0.4676806166761205,
+          0.47824520061494175,
+          0.10969682016490585
+        ]
+      },
+      "old_diagnostics": {
+        "score": 1.4188058762097187,
+        "Rp": 0.3643628648719216,
+        "mean_fold_Rp": 0.6860479371261686,
+        "negative_folds": 0,
+        "fold_Rp": [
+          0.8299038278764551,
+          0.4467787863054746,
+          0.7203568047182118,
+          0.7471523296045329
+        ]
+      },
+      "new_diagnostics": {
+        "score": 1.5783943756702412,
+        "Rp": 0.4145482535304877,
+        "mean_fold_Rp": 0.02398001257639077,
+        "negative_folds": 2,
+        "fold_Rp": [
+          -0.007461189405068794,
+          0.1680850398424442,
+          0.1075956770729117,
+          -0.17229947720472402
+        ]
+      }
+    }
+  }
+}

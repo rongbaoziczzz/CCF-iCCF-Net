@@ -1,0 +1,42 @@
+{
+  "algorithm": "iCCF-Net",
+  "implemented_ideas": [
+    "spectral dilated TCN",
+    "gated cross-attention",
+    "image/spectral bypass experts",
+    "modality dropout",
+    "heteroscedastic mean and uncertainty output",
+    "multi-task NLL+SmoothL1+CCC"
+  ],
+  "inputs": "image + SNV/derivative spectrum + drying code, matching original CCF-Net",
+  "spectral_input": {
+    "configured_range_nm": [
+      400.0,
+      1000.0
+    ],
+    "inclusive": true,
+    "measured_points": 1669,
+    "measured_min_nm": 400.032,
+    "measured_max_nm": 999.7289999999999
+  },
+  "folds": [
+    {
+      "seed": 42,
+      "validation_experiment": 1
+    },
+    {
+      "seed": 77,
+      "validation_experiment": 2
+    },
+    {
+      "seed": 123,
+      "validation_experiment": 3
+    },
+    {
+      "seed": 202,
+      "validation_experiment": 4
+    }
+  ],
+  "cold_hot_handling": "independent rows; same fold; pooled Rp; no averaging",
+  "test_label_selection": false
+}

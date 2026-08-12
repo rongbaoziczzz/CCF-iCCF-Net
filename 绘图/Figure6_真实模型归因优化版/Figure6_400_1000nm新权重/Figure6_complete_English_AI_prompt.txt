@@ -1,0 +1,48 @@
+Create a publication-grade scientific multi-panel figure for a Nature Machine Intelligence or Nature Communications paper. This is a mechanism and interpretability figure for a multimodal tea-quality regression model named CCF-iCCF. The figure must be an asymmetric mixed-modality composition, not a dashboard and not a workflow diagram.
+
+SCIENTIFIC CLAIM
+The trained CCF-iCCF model shows partially shared but target-weighted spatial and spectral attribution patterns, with moderate explanation stability across four independently trained checkpoints. All displayed heatmaps and numbers must be supplied from real exported model arrays. Never invent attribution hotspots, wavelength bands, confidence intervals, p-values, or model metrics.
+
+CANVAS AND LAYOUT
+- Double-column journal figure, approximately 183 mm wide by 144 mm high, white background, landscape orientation.
+- Three panels only, labelled with small bold lowercase letters a, b, c at the upper left.
+- Panel a is the hero panel and occupies about 63% of the width across the full height.
+- Panels b and c form a narrower right column, b above c.
+- Use alignment and white space instead of cards, thick boxes, shadows, or decorative frames.
+
+PANEL a - PAIRED LOCAL ATTRIBUTION FOR ONE REAL TEST RECORD
+- Use the real representative test record 2-CA-3-cold, selected by the predefined rule: its mean IQR-normalized absolute error is closest to the cohort median. Do not describe it as the best sample.
+- Top row: four equal square image cells. First cell is the original cropped RGB tea image labelled "RGB input". The next three cells are the same image with checkpoint-ensemble absolute Integrated Gradients overlays for FAA, CAF, and CHL.
+- Label the three overlays "FAA | CCF", "CAF | CCF + weather", and "CHL | iCCF". Under each overlay, place the supplied measured value y and predicted value y_pred. Do not fabricate or alter the supplied values.
+- Attribution overlay colors: transparent pale yellow at low magnitude, muted orange at medium magnitude, dark burgundy at high magnitude. Preserve visible tea texture below the overlay. Label the scale as within-target normalized absolute IG.
+- Bottom area: one measured reflectance curve aligned to three thin attribution tracks. Use the supplied real wavelength axis and reflectance values. The three tracks show checkpoint-ensemble absolute spectral Integrated Gradients for FAA, CAF, and CHL, each normalized within target. Use teal for FAA, muted orange for CAF, and blue for CHL. Keep all tracks perfectly wavelength-aligned. Do not add manually chosen spectral bands.
+
+PANEL b - POPULATION SPECTRAL ATTRIBUTION ATLAS
+- Create a compact five-row heatmap using supplied median absolute Integrated Gradients from all 64 independent held-out test records and four checkpoints.
+- Rows, in this exact order: "FAA | CCF", "CAF | CCF + weather", "WE | iCCF", "CHL | iCCF", "TP | CCF". Columns follow the real wavelength axis.
+- Normalize each row to its own maximum and state "row-normalized median |IG|". Use a restrained sequential palette from near-white through pale aqua to deep teal. No rainbow colors and no invented wavelength-band shading.
+- Display only the model-derived 400-1000 nm attribution range. Do not invent chemical bands or extrapolate beyond the trained wavelength interval. Do not visually exaggerate differences between targets when their attribution profiles are partially shared.
+- Attach a slim horizontal Rp bar strip to the right, aligned row by row. Use the exact exported held-out Rp values from the new 400-1000 nm model: FAA 0.8707, CAF 0.4614, WE 0.8465, CHL 0.7984, TP 0.7317. Direct-label each bar with two decimals. Teal indicates CCF, muted orange indicates weather-conditioned CCF, and blue indicates iCCF.
+
+PANEL c - CROSS-CHECKPOINT ATTRIBUTION STABILITY
+- Draw five horizontal raincloud-style distributions using the supplied 64 sample-level stability values per target.
+- Stability is the mean pairwise cosine similarity of absolute spectral Integrated Gradients across the four trained checkpoints.
+- For each target, show a soft half-violin or density silhouette, all individual points with low opacity, a thick interquartile segment, a white median dot with dark outline, and the exact median value at the far right.
+- Use the same target colors as panel a. X-axis is "Mean pairwise cosine similarity", fixed from 0 to 1. Do not add arbitrary high/low thresholds or significance brackets.
+
+SCIENTIFIC INTEGRITY
+- FAA, CAF, WE, CHL and TP are direct targets. Phenol/amino ratio is derived as TP/FAA and must not receive an independent attribution or gate row.
+- Cold- and hot-dried measurements are independent records included together in the 64-record pooled test set; they are not separated and not averaged.
+- Integrated Gradients are associative explanations, not causal effects. Do not use causal arrows or causal wording.
+- All image overlays, spectral heatmaps, stability values and predictions must come from the attached exported arrays and CSV files. If exact numeric or raster data are not available to the image-generation system, preserve the layout but leave a clearly marked data-placement region rather than inventing results.
+
+VISUAL STYLE
+- Nature Machine Intelligence / Nature Communications visual standard: restrained, precise, information-dense, low visual noise.
+- Pure white background. Flat 2D scientific graphics. No gradients in backgrounds, no 3D perspective, no glow, no drop shadows, no rounded dashboard cards, no PPT-style banners, no decorative icons.
+- Use Arial or Helvetica. Horizontal text only. Panel labels 8 pt, plot text 6-7 pt at final print size. Keep all text editable.
+- Use thin dark-gray axes, subtle light-gray grid lines only where helpful, and direct labels instead of repeated legends.
+- Ensure no line, annotation, or label overlaps another element.
+
+OUTPUT
+- Produce an editable vector SVG or PDF plus a 600 dpi TIFF/PNG preview.
+- Preserve exact panel geometry and numerical content. The result must read as a formal journal figure, not a presentation slide or infographic.
