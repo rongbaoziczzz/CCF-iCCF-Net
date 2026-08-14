@@ -1,0 +1,79 @@
+{
+  "algorithm": "CCF-iCCF-Net reviewer revision: literature-guided target-specific spectral bands and shadow-robust image input",
+  "profile": "reviewer",
+  "target_band_intervals_nm": {
+    "free_amino_acids": [
+      [
+        760.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "caffeine": [
+      [
+        780.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "water_extract": [
+      [
+        850.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "chlorophyll": [
+      [
+        510.0,
+        610.0,
+        1.0
+      ],
+      [
+        640.0,
+        760.0,
+        0.55
+      ]
+    ],
+    "tea_polyphenols": [
+      [
+        500.0,
+        660.0,
+        0.85
+      ],
+      [
+        760.0,
+        1000.0,
+        1.0
+      ]
+    ]
+  },
+  "spectral_range_nm": [
+    400.032,
+    999.7289999999999
+  ],
+  "spectral_channels": [
+    "smoothed SNV",
+    "first derivative",
+    "second derivative"
+  ],
+  "image_preprocessing": "foreground tissue mask with darkest 4% tissue candidate suppression; excluded pixels set to training mean",
+  "robustness": {
+    "shadow_nuisance_amplitude": 0.18,
+    "shadow_invariance_weight": 0.08,
+    "spectral_invariance_weight": 0.04
+  },
+  "selection": "candidate profiles compared using leave-one-experiment validation only; prediction labels not used for profile selection",
+  "folds": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "weather_features": [
+    "mean_temperature_7d",
+    "diurnal_range_7d",
+    "rain_fraction_7d",
+    "sunny_fraction_7d"
+  ]
+}

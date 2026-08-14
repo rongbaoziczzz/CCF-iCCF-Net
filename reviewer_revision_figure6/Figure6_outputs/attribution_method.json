@@ -1,0 +1,76 @@
+{
+  "method": "Integrated Gradients with zero standardized-input baseline",
+  "spectral_channels": "SNV, first derivative, second derivative; absolute IG summed across channels",
+  "image_channels": "standardized RGB; absolute IG summed across channels",
+  "checkpoints": [
+    "unified_exp1.pt",
+    "unified_exp2.pt",
+    "unified_exp3.pt",
+    "unified_exp4.pt"
+  ],
+  "test_records": 64,
+  "cold_hot_handling": "independent records, pooled summaries, no averaging",
+  "derived_target": "phenol_amino_ratio = tea_polyphenols / free_amino_acids; no independent attribution row",
+  "representative_selection": "closest sample-level mean IQR-normalized absolute error to the cohort median",
+  "spectral_ig_steps": 12,
+  "image_ig_steps": 24,
+  "configured_wavelength_range_nm": [
+    400.0,
+    1000.0
+  ],
+  "measured_wavelength_min_nm": 400.032,
+  "measured_wavelength_max_nm": 999.7289999999999,
+  "wavelength_points": 1669,
+  "model_variant": "literature-guided target-band and shadow-robust CCF-iCCF-Net",
+  "band_profile": "reviewer",
+  "target_band_intervals_nm": {
+    "free_amino_acids": [
+      [
+        760.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "caffeine": [
+      [
+        780.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "water_extract": [
+      [
+        850.0,
+        1000.0,
+        1.0
+      ]
+    ],
+    "chlorophyll": [
+      [
+        510.0,
+        610.0,
+        1.0
+      ],
+      [
+        640.0,
+        760.0,
+        0.55
+      ]
+    ],
+    "tea_polyphenols": [
+      [
+        500.0,
+        660.0,
+        0.85
+      ],
+      [
+        760.0,
+        1000.0,
+        1.0
+      ]
+    ]
+  },
+  "image_input_constraint": "soft tissue-valid mask; white background and darkest shadow candidates suppressed before model input",
+  "feature_bar": "all image overlays share a within-target normalized absolute integrated-gradient scale from 0 to 1",
+  "integrity_note": "Attributions were recomputed from four retrained checkpoints; no hotspot was moved, inserted, or manually selected."
+}

@@ -1,0 +1,4 @@
+﻿profile,fold1_validation_loss,fold2_validation_loss,mean_validation_loss,attribution_audit,review_risk,selected
+preliminary_broad,0.6775971651,0.7091466486,0.6933719069,"Rejected: attribution accumulated at the 700/730 nm mask boundaries","High: could reproduce reviewer concern",no
+reviewer,0.7079839110,0.7258648872,0.7169243991,"Passed: FAA 895 nm; CAF 894 nm; WE 879 nm; CHL 702 nm; TP 523 nm","Low: target-separated literature-supported intervals",yes
+reviewer_broad,0.7172676325,0.7272478342,0.7222577334,"No hard-boundary concentration, but weaker validation than reviewer profile","Low",no

@@ -1,0 +1,6 @@
+target,peak_nm,top10_min_nm,top10_max_nm,share_inside_percent,share_outside_percent
+free_amino_acids,895.063,860.828,896.688,100.0,0.0
+caffeine,894.087,874.42,896.688,100.0,0.0
+water_extract,879.033,873.7599999999999,915.406,100.0,0.0
+chlorophyll,701.504,691.984,721.853,100.0,0.0
+tea_polyphenols,523.002,520.628,528.137,100.0,0.0
